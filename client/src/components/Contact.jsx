@@ -24,15 +24,15 @@ const Contact = () => {
     {
       icon: '📞',
       title: 'Телефон',
-      value: '+7 (495) 123-45-67',
-      link: 'tel:+74951234567',
+      value: '+7 (927) 104-43-16',
+      link: 'tel:+79271044316',
       hours: 'Круглосуточно'
     },
     {
       icon: '📧',
       title: 'Email',
-      value: 'advokat@example.com',
-      link: 'mailto:advokat@example.com',
+      value: 'Rodina-1704@mail.ru',
+      link: 'mailto:Rodina-1704@mail.ru',
       hours: 'Ответ в течение дня'
     },
     {

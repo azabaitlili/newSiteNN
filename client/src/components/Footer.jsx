@@ -19,11 +19,8 @@ const Footer = () => {
   ];
 
   const socialLinks = [
-    { name: 'Facebook', icon: '📘' },
-    { name: 'LinkedIn', icon: '💼' },
-    { name: 'Telegram', icon: '✈️' },
-    { name: 'Instagram', icon: '📷' },
-  ];
+      { name: 'Telegram', icon: '✈️' },
+      ];
 
   return (
     <footer className="footer">
@@ -35,7 +32,7 @@ const Footer = () => {
               <div className="footer-logo-inner">
                 <div className="footer-logo-icon">⚖️</div>
                 <div className="footer-logo-text">
-                  <div className="footer-logo-title">Александр Петров</div>
+                  <div className="footer-logo-title">Родина Олеся Юрьевна</div>
                   <div className="footer-logo-subtitle">Адвокат</div>
                 </div>
               </div>

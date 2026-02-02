@@ -18,7 +18,7 @@ const Header = () => {
           <div className="logo">
             <div className="logo-icon">⚖️</div>
             <div className="logo-text">
-              <div className="logo-title">Александр Петров</div>
+              <div className="logo-title">Родина Олеся Юрьевна</div>
               <div className="logo-subtitle">Адвокат | Юридические услуги</div>
             </div>
           </div>
@@ -38,7 +38,7 @@ const Header = () => {
           <div className="header-actions">
             <div className="header-phone">
               <div className="phone-label">Бесплатная консультация</div>
-              <a href="tel:+74951234567" className="phone-number">+7 (495) 123-45-67</a>
+              <a href="tel:+74951234567" className="phone-number">+7 (927) 104-43-16</a>
             </div>
             <a href="#contact" className="btn btn-primary">Записаться</a>
           </div>
@@ -69,7 +69,7 @@ const Header = () => {
               ))}
             </ul>
             <div className="mobile-actions">
-              <a href="tel:+74951234567" className="mobile-phone">+7 (495) 123-45-67</a>
+              <a href="tel:+74951234567" className="mobile-phone">+7 (927) 104 43 16</a>
               <a href="#contact" className="btn btn-primary">Записаться</a>
             </div>
           </div>

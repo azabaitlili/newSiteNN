@@ -30,7 +30,7 @@ const Hero = () => {
                 <div className="contact-icon">📞</div>
                 <div>
                   <div className="contact-label">Звоните 24/7</div>
-                  <a href="tel:+74951234567" className="contact-value">+7 (495) 123-45-67</a>
+                  <a href="tel:+74951234567" className="contact-value">+7 (927) 104-43-16</a>
                 </div>
               </div>
               

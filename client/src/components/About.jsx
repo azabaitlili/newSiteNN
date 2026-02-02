@@ -11,7 +11,7 @@ const About = () => {
             <div className="image-placeholder">
               <div className="image-overlay"></div>
               <div className="image-info">
-                <h3>Александр Петров</h3>
+                <h3>Родина Олеся Юрьевна</h3>
                 <p>Адвокат, член Адвокатской палаты г. Москвы</p>
                 <div className="image-badges">
                   <span className="badge">Стаж 15 лет</span>
